@@ -1,0 +1,22 @@
+﻿ EMPLOYEE WORKFORCE ANALYSIS;;;;;;;;
+Employee ID;First Name;Last Name;Department;Job Title;Gender;Age; Salary (R) ;Date Joined
+11;Daniel;Thomas;Finance;Accounts Clerk;Male;24; R12 500,00 ;2024/02/12
+15;William;Clark;Marketing;Content Creator;Male;25; R14 000,00 ;2023/07/11
+5;David;Miller;Sales;Sales Representative;Male;26; R14 500,00 ;2023/02/01
+18;Isabella;Walker;Sales;Sales Representative;Female;27; R15 000,00 ;2022/08/15
+13;Robert;White;Sales;Sales Representative;Male;30; R15 500,00 ;2021/06/21
+19;Thomas;Hall;HR;HR Assistant;Male;23; R16 000,00 ;2026/01/12
+7;Michael;Wilson;IT;IT Support Technician;Male;27; R16 000,00 ;2022/04/18
+2;Alice;Johnson;Marketing;Marketing Officer;Female;28; R16 500,00 ;2022/06/10
+20;Evelyn;Allen;Marketing;Marketing Officer;Female;29; R17 000,00 ;2021/04/25
+8;Olivia;Taylor;HR;Recruitment Officer;Female;29; R17 500,00 ;2023/01/09
+1;John;Smith;Finance;Accountant;Male;32; R18 500,00 ;2021/03/15
+4;Sarah;Williams;HR;HR Officer;Female;35; R19 000,00 ;2019/08/12
+6;Emma;Davis;Finance;Financial Analyst;Female;31; R21 000,00 ;2021/11/05
+3;Peter;Brown;IT;Data Analyst;Male;30; R22 000,00 ;2020/01/20
+16;Mia;Lewis;Finance;Financial Analyst;Female;34; R22 500,00 ;2019/10/03
+12;Charlotte;Jackson;IT;Software Developer;Female;33; R25 000,00 ;2020/09/17
+10;Sophia;Martin;Marketing;Marketing Manager;Female;36; R26 000,00 ;2019/07/14
+17;Joseph;Robinson;IT;System Administrator;Male;38; R27 000,00 ;2018/11/19
+9;James;Anderson;Sales;Sales Manager;Male;39; R28 000,00 ;2018/05/22
+14;Amelia;Harris;HR;HR Manager;Female;41; R30 000,00 ;2017/03/06
