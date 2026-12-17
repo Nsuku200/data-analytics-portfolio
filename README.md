@@ -16,6 +16,7 @@ My portfolio will showcase projects involving:
 - Banking Data Analysis
 - Bank Loan Analysis
 - Business Sales Analysis
+- [Employee Workforce Analysis](./Employee%20Workforce%20Analysis/) – Analysed employee data using Excel, SQL and Power BI, with a supporting PowerPoint presentation.
 
 ## Goal
 To turn raw data into meaningful insights that support better business decisions.
